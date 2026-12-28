@@ -1,0 +1,8 @@
+#ifndef CLOCK_CONFIG_H
+#define CLOCK_CONFIG_H
+
+#define SYSTEM_CLOCK_HZ       72000000U
+#define APB1_CLOCK_HZ         36000000U
+#define ADC_CLOCK_DIVIDER     RCC_ADCPCLK2_DIV6
+
+#endif 
